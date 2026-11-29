@@ -514,6 +514,11 @@ hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
 
 [[files]]
+file = "mods/better-discord-hook.pw.toml"
+hash = "b2ae866c2fc30e4600be364a3b90f773a7807a10cd67dd2576213dad9670c2a6"
+metafile = true
+
+[[files]]
 file = "mods/better-modlist.pw.toml"
 hash = "421bb187226a76e25fb0650382cf4b3e2824a8a315241ef3d17a6626be0e1580"
 metafile = true
@@ -791,11 +796,6 @@ metafile = true
 [[files]]
 file = "mods/deployer.pw.toml"
 hash = "0e4942ab12e496d3649dc35f1734c20c9fb46e235265f7076a2465eb1b139473"
-metafile = true
-
-[[files]]
-file = "mods/discordhook.pw.toml"
-hash = "1a27ffcbdcff3f156be5f0aacd291f716120499cbe1a82d431b09797c4f7100c"
 metafile = true
 
 [[files]]
