@@ -5,4 +5,4 @@ side = "server"
 [download]
 url = "https://starsoul-industuries.denizblue.workers.dev/files/betterdiscordhook-1.0.0.jar"
 hash-format = "sha512"
-hash = "d0c75f83be0968d21c705f79373997a410d761b3e06f7372c294fad0bd2ad562e3d897273ea9074b0cb0c11b841a2c955490a37a798f025266491b30c02234b6"
+hash = "d290efec0844d8b554658dd619a510e24d7c609337e8ca855ab35794d0f396f2feea616fe28deb1de74975496727d7c570eda0f6ca9afe38d0d699458e46fb8a"

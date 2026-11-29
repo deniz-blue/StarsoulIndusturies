@@ -515,7 +515,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-discord-hook.pw.toml"
-hash = "b2ae866c2fc30e4600be364a3b90f773a7807a10cd67dd2576213dad9670c2a6"
+hash = "fe6188deaa4d40fd6b06d6eb7325f408bcd83d94eef95c4522068a1b4c7773b7"
 metafile = true
 
 [[files]]
