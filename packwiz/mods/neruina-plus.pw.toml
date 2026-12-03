@@ -1,8 +1,8 @@
 name = "Neruina Plus"
-filename = "neruina_plus-0.1.0.jar"
+filename = "neruina_plus-0.1.1.jar"
 side = "server"
 
 [download]
-url = "https://starsoul-industuries.denizblue.workers.dev/files/neruina_plus-0.1.0.jar"
+url = "https://starsoul-industuries.denizblue.workers.dev/files/neruina_plus-0.1.1.jar"
 hash-format = "sha512"
-hash = "cf406ffbb13bc3475906f580368b7ea2cf67661bcc3479c10d0eb31bbc13ff63418f17104aa49b0c37f6a887a33b2b8ca0d013eb5db11813c5bf36daee44009c"
+hash = "02aca2ed4c7d151153f2316d4eb8f379d9920b22336b23e19ac983795d3791644c5621e6a6bc68a31f345ab7d80a7752355082f0e70e8eab8680551cf93248d8"
