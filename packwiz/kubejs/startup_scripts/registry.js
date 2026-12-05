@@ -1,16 +1,3 @@
-StartupEvents.registry('item', event => {
-    event.create('incomplete_cog', 'create:sequenced_assembly');
-
-    event.create('malformed_cog')
-        .displayName('Malformed Cog')
-        .unstackable()
-        .tooltip(Text.gray('Whoops!'));
-
-    event.create('unprocessed_cog')
-        .displayName('Unprocessed Cog')
-        .unstackable();
-});
-
 StartupEvents.registry('block', event => {
     event.create('charcoal_block')
         .displayName("Block of Charcoal")

@@ -426,7 +426,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/registry.js"
-hash = "19916cd8b7cb1e940304f4d97282abde3928488a4b260773001214955a2622c6"
+hash = "7fdb71c19b32dfc1fc9db35a8f8f2b4f080ecd0c4b73cbfec04be8f4d086c8a2"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
