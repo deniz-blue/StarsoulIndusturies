@@ -325,6 +325,10 @@ file = "kubejs/data/starsoul/curios/slots/head.json"
 hash = "c59b94f2aa924976c62aa10f6dd2536b2105cbc334e2dbc36a6f9e539d2abe39"
 
 [[files]]
+file = "kubejs/server_scripts/imtaggingit/slabs.js"
+hash = "f3c0c336151252416c5fb943f577434f3b2ec88c336efb74da8d586ff4695e63"
+
+[[files]]
 file = "kubejs/server_scripts/imtaggingit/wrench_pickup.js"
 hash = "7bec24ee74217cb79821658a2076f7c9dfedece5cbf6f46965dc7ead38938246"
 
