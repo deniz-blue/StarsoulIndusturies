@@ -36,6 +36,9 @@ levels = []
 #Messages logged by loggers with the specified names will be filtered out and not logged.
 loggers = []
 #Messages containing the specified substrings will be filtered out and not logged.
-strings = ["Couldn't find sub-level at"]
+strings = [
+    "Couldn't find sub-level at",
+    "Tried to Access unprepared network space of",
+]
 #Messages that match the specified regexes will be filtered out and not logged.
 regexes = []
