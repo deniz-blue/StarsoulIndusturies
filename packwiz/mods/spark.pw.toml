@@ -1,13 +1,8 @@
-name = "spark"
-filename = "spark-1.10.124-neoforge.jar"
+name = "Spark"
+filename = "spark-1.10.124-neoforge-JavaV25-FIX.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar"
+url = "https://starsoul-industuries.denizblue.workers.dev/files/spark-1.10.124-neoforge-JavaV25-FIX.jar"
 hash-format = "sha512"
-hash = "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4"
-
-[update]
-[update.modrinth]
-mod-id = "l6YH9Als"
-version = "v5qtqRQi"
+hash = "74a9b380a311ce9edce1797ce1412b607c4d7b92333b69e7d996a3f28abdf40d8c4c62a52d91fea3bf4e28e2a3042224eada06c667bc39cf57284bbb62b9689c"
