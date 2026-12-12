@@ -1345,7 +1345,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark-auto.pw.toml"
-hash = "6d3bc8b6b12917ec10403fd0dcd4a500a5ae7a954a7855c2c14228afdc09394e"
+hash = "b28db6111ddb7dbbe5c1cde0061ab91ba6fcf7fd5288ec6b25a05a936c42f43f"
 metafile = true
 
 [[files]]
