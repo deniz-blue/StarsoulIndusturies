@@ -1,0 +1,13 @@
+name = "Omni Speed Controller Fix"
+filename = "omni-speed-controller-fix-1.2.0-mc1.21.1-neoforge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "cd2d553339e18841f41ff27114c44f1ac89aa704"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9609350
+project-id = 1742952
