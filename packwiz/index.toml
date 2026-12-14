@@ -760,7 +760,7 @@ metafile = true
 
 [[files]]
 file = "mods/createlazytick.pw.toml"
-hash = "ae07584746932264822a2311be8391ca00ed6b504ea8973e12f7707f91a825a5"
+hash = "23367b91fd00e4c0cdc75bfd5753135985d608da672a24b2bfa8071a90311ffd"
 metafile = true
 
 [[files]]

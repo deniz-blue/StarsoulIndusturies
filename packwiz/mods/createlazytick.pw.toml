@@ -1,13 +1,13 @@
 name = "Create: LazyTick"
-filename = "CreateLazyTick-2.7.31-6.0.10-neoforge-1.21.1.jar"
+filename = "CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Z0d7hFh4/versions/FB71PjzD/CreateLazyTick-2.7.31-6.0.10-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "26bfec5b371df87f39a1a2c4cc14dc6eb3bba987cd2f9b12578380f21a1aafc4dd0a0179edee8cdb8a02de36b7749df458ad3fde441f5767e2a4a9ed8b958f39"
+hash = "951e496966c416f27a576d2fd642ce915fd31a3bd6ed8a8df08bc145e9f72db496cd3143d0db15e79d69083fed4c5629e5d1758307df64e022b5fe71161d255f"
 
 [update]
 [update.modrinth]
 mod-id = "Z0d7hFh4"
-version = "FB71PjzD"
+version = "SKKe0Z1S"
