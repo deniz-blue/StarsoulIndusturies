@@ -869,6 +869,11 @@ hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
+file = "mods/fast-nbt.pw.toml"
+hash = "1d7562d1aa53ee19801ebdaa92cbea3b7566d69a0585bb8b0705e2841b9b4539"
+metafile = true
+
+[[files]]
 file = "mods/fastevent.pw.toml"
 hash = "e8f80a31178b51937be55f6c78038c38d6b23f38905688edfa9ca5adab2cbc31"
 metafile = true

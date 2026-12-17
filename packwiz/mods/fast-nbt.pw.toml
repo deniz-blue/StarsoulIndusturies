@@ -1,0 +1,13 @@
+name = "Fast NBT"
+filename = "fastnbt-1.21.1-26.9.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b49b12d9d006ec226b77e934994345d19c57972d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8924654
+project-id = 1417466
