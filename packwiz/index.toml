@@ -1369,11 +1369,6 @@ hash = "264a07d75012452c4b0cc23b8c2e61b238eba9b3afdc0ec54f71ecb6b2d5a4a6"
 metafile = true
 
 [[files]]
-file = "mods/starsoul-warns.pw.toml"
-hash = "06d5c71a6dce4353f7dcd6ba6648c1e9c8a86e016c11fbdb6d4a45970690a383"
-metafile = true
-
-[[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
 metafile = true
