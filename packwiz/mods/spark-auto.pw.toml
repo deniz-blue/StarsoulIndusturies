@@ -1,8 +1,8 @@
 name = "Spark Auto"
-filename = "spark_auto-0.2.0.jar"
+filename = "spark_auto-0.2.1.jar"
 side = "server"
 
 [download]
-url = "https://starsoul-industuries.denizblue.workers.dev/files/spark_auto-0.2.0.jar"
+url = "https://starsoul-industuries.denizblue.workers.dev/files/spark_auto-0.2.1.jar"
 hash-format = "sha512"
-hash = "3d74d2f35a447e06eac2564e4965f40c704002c5536571c28ad157658cbd0c3a05a64dc5d0950acce211597e8eef60ebbcef94d4ecbc6e704654c21ea1feac3b"
+hash = "44c66adc6e3c3141eaef4dd714f9a9569bb1d3777c211ae010a13c3bedcc1c8ac5d0e5d5c8e3b0a93122f3b7552b1aed47f9d0c917b0756078eee1f0726faeec"
