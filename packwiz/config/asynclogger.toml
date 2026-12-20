@@ -39,6 +39,7 @@ loggers = []
 strings = [
     "Couldn't find sub-level at",
     "Tried to Access unprepared network space of",
+    "Too many chained neighbor",
 ]
 #Messages that match the specified regexes will be filtered out and not logged.
 regexes = []
