@@ -6,7 +6,7 @@ hash = "0004c7a4679b558ef21f3aa787f9c9db11fbd4efc1adfe79a47883a1932d70e4"
 
 [[files]]
 file = "config/asynclogger.toml"
-hash = "64ff81edd04db964e5fc5d93e8acaaeb33c9d28b8ffc932394d640f982e43527"
+hash = "3492769259f8d15db8c07aa4e6aa8b8f131c0c48db6059660cb38760da0ff31d"
 
 [[files]]
 file = "config/chat_heads.json5"
