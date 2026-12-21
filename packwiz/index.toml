@@ -465,7 +465,7 @@ metafile = true
 
 [[files]]
 file = "mods/anti-xray.pw.toml"
-hash = "f0722d06bb0dbe578c758e028ace680ad084db05e93b0de4fca6cf273b7cb80c"
+hash = "d2b68993a2ea12c5eaa623630a1d1fbf5cf6b98ffbeade303d9e9ad62a445050"
 metafile = true
 
 [[files]]
