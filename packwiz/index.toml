@@ -1444,11 +1444,6 @@ hash = "1f47c89af2b4c6ab92735d68e58412d0b369f7035818e58d02f5982f7fc1186a"
 metafile = true
 
 [[files]]
-file = "mods/zfastnoise.pw.toml"
-hash = "ef15c0a0a5afcf7b11376da33b893a87b8522bef65bdb36fa17d5d6eea810e9f"
-metafile = true
-
-[[files]]
 file = "resourcepacks/angels-weather.pw.toml"
 hash = "f9abc7709bdb15db06a4da0e713ca78bec460e6633c0e6ccde12cd31326da39f"
 metafile = true
