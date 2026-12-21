@@ -464,6 +464,11 @@ hash = "92a2077fb3d27df20550d579d14c43b1feaa605796b217efb7a9d4bdd727f3bf"
 metafile = true
 
 [[files]]
+file = "mods/anti-xray.pw.toml"
+hash = "f0722d06bb0dbe578c758e028ace680ad084db05e93b0de4fca6cf273b7cb80c"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ede3f1a1a9966ecba76bd49ecc839ca1a726fcfa5686d7aad64a46854984db99"
 metafile = true
