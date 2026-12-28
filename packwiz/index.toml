@@ -644,6 +644,11 @@ hash = "70f47022e40ba6d4449ea5b4d436e6342b597c429df47a5ee6d42631ec6c85dc"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-encased-fluid-pipes.pw.toml"
+hash = "479512c2f9a92f3149db5d118b0b9f4edb7599bca4c009224fb30694eb98b1b3"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-flashback.pw.toml"
 hash = "ffce1f7608e0c8cdec8d9e8e6ed0f26e7b722e7283f2bd421758040591a6f972"
 metafile = true
